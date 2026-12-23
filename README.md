@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-plugin-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace) — declared dependency
+- [SigmaOS-plugin-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace) — Applet/desklet/extension marketplace
